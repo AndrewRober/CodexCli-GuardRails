@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "guard-users-mcp"
+version = "1.4.1"
+description = "MCP server wrapper for Guard Users policies."
+keywords = ["mcp", "guardrails", "codex", "safety", "policy"]
+requires-python = ">=3.10"
+authors = [{ name = "Guard Users" }]
+dependencies = []
+
+[project.scripts]
+guard-users-mcp = "mcp_server:run"
